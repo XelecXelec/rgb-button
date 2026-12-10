@@ -1,0 +1,13 @@
+Item,Qty,References,Value,Footprint,Symbol,MPN,Manufacturer
+1,1,C1,4.7uF,Capacitor_SMD:C_0603_1608Metric,Device:C,CL10A475KO8NNNC,Samsung Electro-Mechanics
+2,2,C2 C3,100nF,Capacitor_SMD:C_0603_1608Metric,Device:C,CL10B104KB8NNNC,Samsung Electro-Mechanics
+3,1,D1,150141M173100,LED_SMD:LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100,Device:LED_ABRG,150141M173100,Wurth Elektronik
+4,1,D2,SD05C-01F,Diode_SMD:D_SOD-323,Diode:SD05C-01F,SD05C-01FTG,Littelfuse
+5,1,F1,0.5A hold PTC,Fuse:Fuse_1206_3216Metric,Device:Polyfuse,MF-NSMF050-2,Bourns
+6,1,J1,USB-C power only,Connector_USB:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal,Connector:USB_C_Receptacle_PowerOnly_6P,USB4125-GF-A,GCT
+7,1,J2,UPDI,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Left,Connector:Conn_01x03_Pin,TSM-103-01-L-SV,Samtec
+8,2,R1 R2,5.1k,Resistor_SMD:R_0603_1608Metric,Device:R,RC0603FR-075K1L,YAGEO
+9,4,R3 R4 R5 R7,1k,Resistor_SMD:R_0603_1608Metric,Device:R,RC0603FR-071KL,YAGEO
+10,1,R6,10k,Resistor_SMD:R_0603_1608Metric,Device:R,RC0603FR-0710KL,YAGEO
+11,1,SW1,Tactile 6x6mm,Button_Switch_SMD:SW_Push_1TS009xxxx-xxxx-xxxx_6x6x5mm,Switch:SW_Push,1TS009A-1800-5000-CT,HYP (Hongyuan Precision)
+12,1,U1,ATtiny202-SS,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,MCU_Microchip_ATtiny:ATtiny202-SS,ATTINY202-SSN,Microchip

@@ -1,0 +1,18 @@
+{
+  "project": "rgb_button",
+  "app_version": "0.17.12",
+  "made_with": "Xelecagents",
+  "parts": 17,
+  "nets": 15,
+  "kicad_verified": true,
+  "erc_errors": 0,
+  "review": "pass",
+  "drc_clean": true,
+  "board": {
+    "w_mm": 32.4,
+    "h_mm": 24.3,
+    "layers": 2
+  },
+  "kicad_version": null,
+  "created_at": "2026-12-10T12:40:26Z"
+}
